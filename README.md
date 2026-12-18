@@ -1,8 +1,8 @@
 # Disgaea 2 PC in italiano su macOS
 
-La versione nativa ufficiale per Mac funziona senza CrossOver, ma manca l’italiano. Grazie al team di [traduzionegiochi.it](https://traduzionegiochi.it/traduzioni/disgaea-2-pc) per la traduzione italiana di **Disgaea 2 PC**.
+Disgaea 2 PC è l’ultimo titolo della serie ad aver ricevuto un port ufficiale per Mac. Il gioco gira nativamente su macOS senza bisogno di CrossOver, ma tra le lingue disponibili manca l’italiano. Il team di [traduzionegiochi.it](https://traduzionegiochi.it/traduzioni/disgaea-2-pc) ha tradotto il gioco e ha messo gratuitamente a disposizione di tutti la patch in formato `.exe` per Windows.
 
-Ho creato **Disgaea 2 Italiano.app** con l’aiuto di GPT-6.3 in Codex per applicare la stessa traduzione alla versione Mac. L’app legge i dati della patch v1.0 inclusa senza eseguire il programma Windows.
+Ho creato **Disgaea 2 Italiano.app** per chi vuole applicare la stessa traduzione alla versione Mac di Disgaea 2 PC. L’app legge i dati della patch v1.0 inclusa senza eseguire il programma Windows.
 
 ## Come si usa
 
