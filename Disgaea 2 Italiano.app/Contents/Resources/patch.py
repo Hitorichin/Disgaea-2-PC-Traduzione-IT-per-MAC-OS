@@ -341,9 +341,8 @@ if __name__ == "__main__":
         folder = (
             home / "Library/Application Support/Steam/steamapps/common/Disgaea 2 PC"
         )
-        exe = (
-            home
-            / "Downloads/Disgaea 2 PC - Traduzione italiana/Disgaea 2 PC - Traduzione italiana v1.0.exe"
+        exe = Path(sys.argv[2]) if len(sys.argv) > 2 else (
+            Path(__file__).resolve().parents[3] / "Disgaea 2 PC - Traduzione italiana v1.0.exe"
         )
         check(
             (folder / "disgaea2app.app/Contents/MacOS/disgaea2app").is_file(),
